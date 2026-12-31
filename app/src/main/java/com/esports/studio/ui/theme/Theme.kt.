@@ -5,17 +5,18 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-val DarkBackground = Color(0xFF242C39)
-val DarkSurface = Color(0xFF1C222D)
-val TextLight = Color(0xFFEBE8E3)
-val AccentBeige = Color(0xFFD6CFC4)
+val DeepNavy = Color(0xFF0F172A)
+val CardSurface = Color(0xFF1E293B)
+val TextWhite = Color(0xF8F9FA)
+val AccentBlue = Color(0xFF38BDF8)
+val BorderBlue = Color(0xFF334155)
 
 private val ColorScheme = darkColorScheme(
-    background = DarkBackground,
-    surface = DarkSurface,
-    onBackground = TextLight,
-    onSurface = TextLight,
-    primary = AccentBeige
+    background = DeepNavy,
+    surface = CardSurface,
+    onBackground = TextWhite,
+    onSurface = TextWhite,
+    primary = AccentBlue
 )
 
 @Composable
