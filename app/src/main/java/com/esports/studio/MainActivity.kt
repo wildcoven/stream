@@ -20,6 +20,7 @@ import com.esports.studio.ui.theme.BorderBlue
 import com.esports.studio.ui.theme.CardSurface
 import com.esports.studio.ui.theme.DeepNavy
 import com.esports.studio.ui.theme.TextWhite
+import com.esports.studio.ui.theme.EsportsStudioTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
