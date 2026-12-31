@@ -1,3 +1,4 @@
+
 pluginManagement {
     repositories {
         google()
@@ -6,13 +7,12 @@ pluginManagement {
     }
 }
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPO)
     repositories {
         google()
         mavenCentral()
         maven { url = uri("https://jitpack.io") }
     }
 }
-
 rootProject.name = "eSportsStudio"
 include(":app")
