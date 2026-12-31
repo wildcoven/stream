@@ -1,0 +1,29 @@
+package com.esports.studio.ui.theme
+
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+val DarkBackground = Color(0xFF242C39)
+val DarkSurface = Color(0xFF1C222D)
+val TextLight = Color(0xFFEBE8E3)
+val AccentBeige = Color(0xFFD6CFC4)
+
+private val ColorScheme = darkColorScheme(
+    background = DarkBackground,
+    surface = DarkSurface,
+    onBackground = TextLight,
+    onSurface = TextLight,
+    primary = AccentBeige
+)
+
+@Composable
+fun EsportsStudioTheme(
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        colorScheme = ColorScheme,
+        content = content
+    )
+}
